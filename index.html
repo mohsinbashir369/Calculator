@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🧮 Calculator App</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#calculator">Calculator</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Smart & Interactive Calculator</h1>
+    <p>A modern calculator designed for quick, reliable, and user-friendly calculations.</p>
+    <button class="btn" onclick="showCalculator()">Try Calculator</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Calculator App</h2>
+    <p>
+      This calculator is designed to provide a sleek, modern, and interactive 
+      experience. With support for percentages, double zero, keyboard input, 
+      and smooth animations, it’s built for both functionality and style.
+    </p>
+  </section>
+
+  <!-- Calculator Section -->
+  <section id="calculator" class="calculator-container">
+    <div class="calculator">
+      <input type="text" id="display" disabled>
+      <div class="buttons">
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="deleteChar()">⌫</button>
+        <button onclick="appendChar('%')">%</button>
+        <button onclick="appendChar('/')">÷</button>
+
+        <button onclick="appendChar('7')">7</button>
+        <button onclick="appendChar('8')">8</button>
+        <button onclick="appendChar('9')">9</button>
+        <button onclick="appendChar('*')">×</button>
+
+        <button onclick="appendChar('4')">4</button>
+        <button onclick="appendChar('5')">5</button>
+        <button onclick="appendChar('6')">6</button>
+        <button onclick="appendChar('-')">−</button>
+
+        <button onclick="appendChar('1')">1</button>
+        <button onclick="appendChar('2')">2</button>
+        <button onclick="appendChar('3')">3</button>
+        <button onclick="appendChar('+')">+</button>
+
+        <button onclick="appendChar('0')">0</button>
+        <button onclick="appendChar('00')">00</button>
+        <button onclick="appendChar('.')">.</button>
+        <button class="equal" onclick="calculate()">=</button>
+      </div>
+    </div>
+    <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About This App</h2>
+    <p>
+      This calculator web application was built with HTML, CSS, and JavaScript.  
+      It supports basic arithmetic operations, percentages, double zero input,  
+      and keyboard handling for smooth user experience.  
+      Designed to be lightweight, responsive, and professional for everyday use.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Calculator App | Built by Mohsin Bashir</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
